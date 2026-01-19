@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 
+
 namespace DBcontextpractice.Data
 {
     public class AppDBcontext:DbContext
@@ -8,5 +9,7 @@ namespace DBcontextpractice.Data
         {
                 
         }
+        public DbSet<Book> Books { get; set; }
+        public DbSet<Language> Languages { get; set; } 
     }
 }
